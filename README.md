@@ -4,7 +4,7 @@ A concept redesign of [zentura.agency](https://www.zentura.agency/), built as a 
 
 **Unofficial concept.** Not affiliated with, endorsed by, or commissioned by Zentura. Their projects are credited in the work section; all covers are original / generative placeholders, no Zentura assets were copied.
 
-Live demo: `[https://zentura-reimagined.vercel.app](https://zentura-reimagined.vercel.app)` 
+Live demo: [https://zentura-reimagined.vercel.app](https://zentura-reimagined.vercel.app)
 
 ## What it is
 
